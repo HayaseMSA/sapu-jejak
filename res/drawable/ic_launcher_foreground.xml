@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ikon Sapu Jejak: sapu menyapu foto, gaya garis tipis aksen biru di latar
+     navy seperti ikon Jiplak AR agar cocok dengan UI. Gambar sendiri. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- Konstruksi grid 108, safe zone 18..90, gaya garis tipis ala Jiplak AR:
+         kartu foto putih, sketsa gunung garis biru, aksen kuning, latar navy.
+         Foto 64x64 terpusat (22..86); sapu pada sumbu diagonal 45 derajat
+         x+y=108, gagang satu garis lurus utuh, kepala ramping 24x20. -->
+    <!-- Foto: kartu putih + sketsa garis biru -->
+    <path android:fillColor="#F4F7FB" android:pathData="M30,22 h48 a8,8 0 0,1 8,8 v48 a8,8 0 0,1 -8,8 h-48 a8,8 0 0,1 -8,-8 v-48 a8,8 0 0,1 8,-8 z"/>
+    <path android:fillColor="#FFC93C" android:pathData="M38,38 m-4.5,0 a4.5,4.5 0 1,0 9,0 a4.5,4.5 0 1,0 -9,0"/>
+    <path android:strokeColor="#2B3BFF" android:strokeWidth="3.5" android:strokeLineCap="round" android:strokeLineJoin="round" android:fillColor="#00000000" android:pathData="M27,74 L42,54 L54,68 L63,58 L81,74"/>
+    <path android:strokeColor="#9FB3C8" android:strokeWidth="3" android:strokeLineCap="round" android:fillColor="#00000000" android:pathData="M62,80 h16"/>
+    <!-- Kepala sapu kuning ramping -->
+    <path android:fillColor="#FFC93C" android:pathData="M46.99,49.70 L58.30,61.01 L46.99,77.98 L30.02,61.01 z"/>
+    <!-- Gagang: satu garis lurus utuh 45 derajat, ujung membulat -->
+    <path android:strokeColor="#D29A5B" android:strokeWidth="5.5" android:strokeLineCap="round" android:fillColor="#00000000" android:pathData="M88.00,20.00 L51.23,56.77"/>
+    <!-- Pita biru di pangkal kepala -->
+    <path android:fillColor="#2B3BFF" android:pathData="M46.42,49.13 L58.87,61.58 L55.40,66.60 L41.40,52.60 z"/>
+    <!-- Bulu sapu: garis tipis sejajar sumbu -->
+    <path android:strokeColor="#B97F16" android:strokeWidth="2" android:strokeLineCap="round" android:fillColor="#00000000" android:pathData="M41.40,54.72 L32.49,61.37 M44.37,57.69 L36.03,64.90 M47.34,60.66 L39.56,68.44 M50.31,63.63 L43.10,71.97 M53.28,66.60 L46.63,75.51"/>
+</vector>

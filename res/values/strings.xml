@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sapu Jejak</string>
+    <string name="app_desc">Baca EXIF foto, hapus metadata, dan tutupi area sensitif sebelum foto dibagikan.</string>
+</resources>
