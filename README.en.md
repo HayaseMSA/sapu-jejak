@@ -49,4 +49,4 @@ included in this repository.
 
 ## License
 
-[MIT](LICENSE) © 2026 HayaseMSA.
+[GPL-3.0](LICENSE) © 2026 HayaseMSA.
