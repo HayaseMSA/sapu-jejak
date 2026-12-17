@@ -15,21 +15,21 @@ Versi sumber terbaru: **1.9**. APK versi terbit tersedia di halaman
 
 > **English summary:** Sapu Jejak is a lightweight Android app (about
 > 58 KB, fully offline, no internet permission, 5 languages, Android 8.0+)
-> that sweeps traces from your photos before you share them: read EXIF
+> that removes traces from your photos before you share them: read EXIF
 > data, strip metadata, and cover sensitive areas with blur, mosaic, or
 > solid brushes. Your original photo is never modified. Download the APK
 > from [Releases](https://github.com/HayaseMSA/sapu-jejak/releases).
 
 ## Fitur
 
-- **Info Foto** — lihat merek/tipe HP, lensa, waktu diambil, lokasi GPS,
+- **Info Foto**: lihat merek/tipe HP, lensa, waktu diambil, lokasi GPS,
   resolusi, ukuran berkas, dan jumlah tag metadata pada foto.
-- **Bersihkan Metadata** — simpan salinan tanpa metadata ke galeri
+- **Bersihkan Metadata**: simpan salinan tanpa metadata ke galeri
   (folder Pictures/SapuJejak); foto asli tetap utuh.
-- **Tutupi Area** — coret area sensitif seperti plat nomor, wajah, atau
+- **Tutupi Area**: coret area sensitif seperti plat nomor, wajah, atau
   nomor rumah dengan kuas **Blur**, **Mosaik**, **Solid** (ada pipet
   warna), dan **Hapus** untuk mengembalikan piksel asli.
-- Editor model ibisPaint: pratinjau offset dan ukuran kuas, tepian
+- Editor: pratinjau offset dan ukuran kuas, tepian
   halus yang bisa diatur, undo/redo, perbesar, dan tombol Simpan yang
   nonaktif sampai ada perubahan. Metadata ikut terhapus saat disimpan,
   jadi cukup sekali edit.

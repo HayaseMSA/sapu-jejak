@@ -5,7 +5,7 @@
 ![Sapu Jejak screenshots: home, Photo Info, and the Cover Area editor](docs/screenshots.jpg)
 
 A lightweight Android app in 5 languages (Indonesian, English, Japanese,
-Russian, Spanish) that sweeps traces from your photos before you share
+Russian, Spanish) that removes traces from your photos before you share
 them: read EXIF data, strip metadata, and cover sensitive areas.
 Written in native Java without AndroidX. The APK is about 58 KB, works
 fully offline, and asks for no internet permission; your original photo
@@ -16,14 +16,14 @@ Latest source version: **1.9**. Published APKs are on the
 
 ## Features
 
-- **Photo Info** — see the phone make/model, lens, capture time, GPS
+- **Photo Info**: see the phone make/model, lens, capture time, GPS
   location, resolution, file size, and metadata tag count of a photo.
-- **Strip Metadata** — save a metadata-free copy to your gallery
+- **Strip Metadata**: save a metadata-free copy to your gallery
   (Pictures/SapuJejak folder); the original stays untouched.
-- **Cover Area** — paint over sensitive areas such as license plates,
+- **Cover Area**: paint over sensitive areas such as license plates,
   faces, or house numbers with **Blur**, **Mosaic**, **Solid** (with a
   color eyedropper), and **Erase** brushes to restore original pixels.
-- ibisPaint-style editor: offset and brush-size preview, adjustable
+- Editor: offset and brush-size preview, adjustable
   feathered edges, undo/redo, zoom, and a Save button that stays
   disabled until something changes. Metadata is stripped on save too,
   so one edit is enough.
